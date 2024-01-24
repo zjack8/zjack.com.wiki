@@ -1,5 +1,3 @@
-# Plan
-
 Detailed within this page is the current development plan for zjack.com
 
 ### Purpose
