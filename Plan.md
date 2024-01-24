@@ -19,4 +19,7 @@ Within this section the features and content necessary to showcase my skills wil
 #### React
 React will be used for the front-end as it is currently the most popular front-end framework. Due to its popularity, using React will align with my goal to showcase my skills as a developer by showcasing my understanding and proficiency with industry-standard technology.
 
+#### Django
+Django has been selected for the back-end. Due to my affinity for python, Django is a good choice for building robust, scalable, and maintainable web applications.
+
 ### Conclusion
